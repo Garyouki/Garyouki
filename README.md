@@ -14,6 +14,3 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-
-### Current Projects
-* 🤔[LeetTracking](https://github.com/Garyouki/LeetTracking) - Auto-sync LeetCode to Notion with Ebbinghaus-based review reminders.
